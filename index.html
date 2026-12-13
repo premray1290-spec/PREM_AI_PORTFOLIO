@@ -1,0 +1,1466 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050811">
+
+    <meta name="description"
+        content="Prem Sagar — Aspiring Data Scientist and AI/ML Engineer. Explore my skills, projects and professional journey.">
+
+    <title>Prem Sagar | Data Scientist & AI/ML Engineer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- AMBIENT POINTER AURA -->
+    <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
+
+    <!-- FLOATING CHAPTER RAIL -->
+    <nav class="chapter-rail" id="chapterRail" aria-label="Chapter quick navigation">
+        <a href="#home" class="rail-dot active" data-rail="home"><span>01 · Home</span></a>
+        <a href="#about" class="rail-dot" data-rail="about"><span>02 · About</span></a>
+        <a href="#skills" class="rail-dot" data-rail="skills"><span>03 · Skills</span></a>
+        <a href="#projects" class="rail-dot" data-rail="projects"><span>04 · Projects</span></a>
+        <a href="#experience" class="rail-dot" data-rail="experience"><span>05 · Experience</span></a>
+        <a href="#education" class="rail-dot" data-rail="education"><span>06 · Education</span></a>
+        <a href="#contact" class="rail-dot" data-rail="contact"><span>07 · Contact</span></a>
+    </nav>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+
+        <nav class="nav-links" aria-label="Primary navigation">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <div class="theme-switcher" id="themeSwitcher" role="group" aria-label="Color theme switcher">
+                <span class="theme-studio-tag"><i class="theme-spark" aria-hidden="true">✦</i><em id="activeThemeName">Aurora</em></span>
+                <div class="theme-nodes">
+                    <button type="button" class="theme-dot active" data-theme-set="aurora" data-label="Aurora" title="Aurora Cyan-Iris" aria-label="Aurora Cyan theme"></button>
+                    <button type="button" class="theme-dot" data-theme-set="emerald" data-label="Emerald" title="Emerald Matrix" aria-label="Emerald Matrix theme"></button>
+                    <button type="button" class="theme-dot" data-theme-set="crimson" data-label="Crimson" title="Crimson Eclipse" aria-label="Crimson Eclipse theme"></button>
+                    <button type="button" class="theme-dot" data-theme-set="solar" data-label="Solar" title="Solar Gold" aria-label="Solar Gold theme"></button>
+                </div>
+            </div>
+
+            <button
+                type="button"
+                class="cmd-trigger"
+                id="cmdTrigger"
+                aria-label="Open quick command palette"
+                title="Quick Navigation (Ctrl + K)">
+                <span>Quick Jump</span>
+                <kbd>⌘K</kbd>
+            </button>
+
+            <a href="#contact" class="nav-cta">
+                Let's Talk <span>↗</span>
+            </a>
+
+            <button
+                type="button"
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+    </header>
+
+    <!-- MOBILE NAV DRAWER -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+        <a href="#home">01 · Home</a>
+        <a href="#about">02 · About</a>
+        <a href="#skills">03 · Skills</a>
+        <a href="#projects">04 · Projects</a>
+        <a href="#experience">05 · Experience</a>
+        <a href="#education">06 · Education</a>
+        <a href="#contact">07 · Contact</a>
+    </div>
+
+
+    <main>
+
+        <!-- =====================================
+             CHAPTER 01 — CINEMATIC HOMEPAGE
+             ORIGINAL HOME SECTION PRESERVED
+        ====================================== -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-bg-glow"></div>
+
+            <!-- PARTICLE CANVAS FOR JAVASCRIPT -->
+            <canvas id="energyCanvas" class="hero-canvas"></canvas>
+
+            <div class="hero-particles"></div>
+
+            <div class="hero-content">
+
+                <div class="hero-tag-row">
+                    <div class="hero-tag">
+                        <span class="status-dot"></span>
+                        HELLO, I'M
+                    </div>
+                    <span class="hero-availability">OPEN TO DATA &amp; AI ROLES</span>
+                </div>
+
+                <h1>
+                    Prem <span>Sagar.</span>
+                </h1>
+
+                <h2>
+                    Data Scientist &amp;<br>
+                    <span class="hero-role-cycle" id="heroRoleCycle">AI/ML Engineer</span>
+                </h2>
+
+                <p class="hero-description">
+                    I explore data, uncover hidden patterns and build
+                    intelligent machine learning solutions.
+                    Passionate about transforming ideas into
+                    meaningful, data-driven experiences.
+                </p>
+
+                <div class="hero-workbench spotlight-card" id="heroTerminal">
+                    <div class="wb-header">
+                        <div class="term-dots" aria-hidden="true">
+                            <span></span><span></span><span></span>
+                            <small>ai_kernel.py</small>
+                        </div>
+                        <button type="button" class="term-run-btn" id="termRunBtn" title="Run next stack snippet">
+                            RUN ▶
+                        </button>
+                    </div>
+                    <div class="wb-tabs" id="heroStack" aria-label="Interactive AI and Data Science modules">
+                        <button type="button" class="stack-chip active" data-stack="python">Python</button>
+                        <button type="button" class="stack-chip" data-stack="numpy">NumPy</button>
+                        <button type="button" class="stack-chip" data-stack="dataviz">Data Viz</button>
+                        <button type="button" class="stack-chip" data-stack="ml">Machine Learning</button>
+                        <button type="button" class="stack-chip" data-stack="dl">Deep Learning</button>
+                        <button type="button" class="stack-chip" data-stack="agentic">Agentic AI</button>
+                        <button type="button" class="stack-chip" data-stack="genai">Generative AI</button>
+                    </div>
+                    <div class="term-body">
+                        <span class="term-prompt">&gt;&gt;&gt;</span>
+                        <code id="heroCodeLine">prem.explore(data)  # Uncovering patterns with Python &amp; AI</code>
+                    </div>
+                    <div class="wb-plot-wrap" id="wbPlotWrap">
+                        <div class="wb-plot-top">
+                            <span class="wb-plot-title" id="wbPlotTitle">PYTHON · NEURAL TELEMETRY</span>
+                            <span class="wb-plot-readout" id="wbPlotReadout">nodes=86 · sync=99.4% · 60fps</span>
+                        </div>
+                        <canvas id="wbPlotCanvas" aria-label="Live interactive data science plot"></canvas>
+                    </div>
+                    <div class="term-output-row">
+                        <span class="term-out-badge">OUT</span>
+                        <span class="term-out-text" id="heroCodeOutput">kernel ready · 86 synaptic nodes · 60fps neural mesh</span>
+                        <svg class="term-wave" viewBox="0 0 64 16" aria-hidden="true">
+                            <path d="M1 9 L9 9 L14 3 L20 14 L26 5 L32 11 L38 4 L44 12 L50 8 L63 8" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn-primary">
+                        View My Work <span>→</span>
+                    </a>
+
+                    <a href="Prem%20Data.pdf"
+                        class="btn-outline"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Download CV <span>↓</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div class="stat">
+                        <i class="stat-idx">01</i>
+                        <strong>2+</strong>
+                        <span>Months Experience</span>
+                    </div>
+
+                    <div class="stat">
+                        <i class="stat-idx">02</i>
+                        <strong>03</strong>
+                        <span>ML Projects</span>
+                    </div>
+
+                    <div class="stat">
+                        <i class="stat-idx">03</i>
+                        <strong>2027</strong>
+                        <span>Graduation</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FULL-SCREEN INTERACTIVE 3D AI CANVAS STAGE -->
+            <div class="hero-visual hero-visual-fullscreen" id="heroVisual">
+                <div class="ai-canvas-stage" id="aiCanvasStage">
+                    <canvas id="heroAiCanvas" aria-label="Interactive full-screen AI and Machine Learning visualization"></canvas>
+                </div>
+            </div>
+
+            <!-- FLOATING BOTTOM-RIGHT AI CONSOLE CONTROLS -->
+            <div class="hero-ai-console hero-console-floating" id="heroAiConsole">
+                <div class="ai-console-header">
+                    <span class="ai-console-status">
+                        <i class="ht-dot"></i>
+                        LIVE AI STAGE
+                    </span>
+                    <div class="ai-mode-tabs" role="tablist" aria-label="AI visualization mode">
+                        <button type="button" class="ai-mode-btn active" data-ai-mode="neural" role="tab" aria-selected="true">Neural</button>
+                        <button type="button" class="ai-mode-btn" data-ai-mode="regression" role="tab" aria-selected="false">Regression</button>
+                        <button type="button" class="ai-mode-btn" data-ai-mode="forecast" role="tab" aria-selected="false">Forecast</button>
+                        <button type="button" class="ai-mode-btn" data-ai-mode="vortex" role="tab" aria-selected="false">Vortex</button>
+                    </div>
+                </div>
+
+                <div class="ai-stage-badge" id="aiStageBadge">
+                    <span>3D SYNAPTIC MESH</span>
+                    <small>Click anywhere to pulse ⚡</small>
+                </div>
+
+                <a href="#projects" class="portrait-dock" aria-label="Inspect featured Car Price Prediction R2 score">
+                    <div class="pd-left">
+                        <span class="pd-status"><i class="ht-dot"></i> FEATURED MODEL</span>
+                        <strong id="aiDockTitle">Car Price Prediction</strong>
+                    </div>
+                    <div class="pd-right">
+                        <span class="pd-score" id="aiDockMetric">0.9633 <em>R²</em></span>
+                        <span class="pd-arrow">Inspect ↗</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="hero-bottom-line">
+                <span>BASED IN INDIA</span>
+                <a href="#about" class="hero-scroll-cue">SCROLL TO EXPLORE ↓</a>
+                <span>01 — INTRODUCTION</span>
+            </div>
+
+        </section>
+
+        <!-- INFINITE TECH MARQUEE RIBBON -->
+        <div class="tech-marquee" id="techMarquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span>PYTHON</span><i>✦</i>
+                <span>DATA SCIENCE</span><i>✦</i>
+                <span>MACHINE LEARNING</span><i>✦</i>
+                <span>SCIKIT-LEARN</span><i>✦</i>
+                <span>PANDAS</span><i>✦</i>
+                <span>NUMPY</span><i>✦</i>
+                <span>FORECASTING</span><i>✦</i>
+                <span>POSTGRESQL</span><i>✦</i>
+                <span>NODE.JS</span><i>✦</i>
+                <span>EXPRESS.JS</span><i>✦</i>
+                <span>AI INTEGRATION</span><i>✦</i>
+                <span>PYTHON</span><i>✦</i>
+                <span>DATA SCIENCE</span><i>✦</i>
+                <span>MACHINE LEARNING</span><i>✦</i>
+                <span>SCIKIT-LEARN</span><i>✦</i>
+                <span>PANDAS</span><i>✦</i>
+                <span>NUMPY</span><i>✦</i>
+                <span>FORECASTING</span><i>✦</i>
+                <span>POSTGRESQL</span><i>✦</i>
+                <span>NODE.JS</span><i>✦</i>
+                <span>EXPRESS.JS</span><i>✦</i>
+                <span>AI INTEGRATION</span><i>✦</i>
+            </div>
+        </div>
+
+
+        <!-- =====================================
+             CHAPTER 02 — ABOUT ME
+        ====================================== -->
+
+        <section class="about-page" id="about">
+
+            <div class="about-topline">
+                <span>02 / ABOUT ME</span>
+                <span>THE PERSON BEHIND THE DATA</span>
+            </div>
+
+            <div class="about-layout">
+
+                <!-- LEFT CONTENT -->
+                <div class="about-left">
+
+                    <p class="about-eyebrow">
+                        A LITTLE INTRODUCTION
+                    </p>
+
+                    <h2>
+                        Turning Data
+                        <span>Into Intelligence.</span>
+                    </h2>
+
+                    <div class="about-tabs" role="tablist" aria-label="Focus areas">
+                        <button type="button" class="about-tab active" data-tab="mindset" role="tab" aria-selected="true">◈ Mindset</button>
+                        <button type="button" class="about-tab" data-tab="workflow" role="tab" aria-selected="false">⬡ ML Workflow</button>
+                        <button type="button" class="about-tab" data-tab="vision" role="tab" aria-selected="false">✦ Vision</button>
+                    </div>
+
+                    <div class="about-description">
+
+                        <div class="about-tab-panel active" data-panel="mindset">
+                            <p>
+                                Hello, I'm <strong>Prem Sagar</strong> — an aspiring
+                                Data Scientist and AI/ML Engineer passionate about
+                                transforming raw data into meaningful insights
+                                and intelligent solutions.
+                            </p>
+
+                            <p>
+                                I enjoy exploring datasets, discovering patterns,
+                                building machine learning models and developing
+                                technology that solves real-world problems.
+                            </p>
+                        </div>
+
+                        <div class="about-tab-panel" data-panel="workflow">
+                            <p>
+                                My approach bridges <strong>exploratory data analysis</strong>,
+                                feature engineering, and model evaluation — ensuring every
+                                prediction is backed by clean data and measurable performance.
+                            </p>
+
+                            <p>
+                                Alongside Python and Scikit-learn, I work with backend systems
+                                using <strong>Node.js, Express, and PostgreSQL</strong> to bring
+                                ML models into real-world applications.
+                            </p>
+                        </div>
+
+                        <div class="about-tab-panel" data-panel="vision">
+                            <p>
+                                My journey combines analytical thinking,
+                                continuous learning and hands-on development
+                                across Data Science, Machine Learning and
+                                AI-driven applications.
+                            </p>
+
+                            <p>
+                                Currently pursuing <strong>B.Tech in Computer Science (2027)</strong>
+                                while gaining industry exposure as an IT Trainee at SuperSeva.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="about-pillars" aria-label="Core engineering principles">
+                        <div class="pillar-chip spotlight-card">
+                            <i>01</i>
+                            <strong>Clean Data</strong>
+                            <small>EDA &amp; Feature Prep</small>
+                        </div>
+                        <div class="pillar-chip spotlight-card">
+                            <i>02</i>
+                            <strong>Smart Models</strong>
+                            <small>Predict &amp; Evaluate</small>
+                        </div>
+                        <div class="pillar-chip spotlight-card">
+                            <i>03</i>
+                            <strong>Real Impact</strong>
+                            <small>AI + Backend</small>
+                        </div>
+                    </div>
+
+                    <a href="#projects" class="about-explore">
+                        EXPLORE MY WORK
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+
+                <!-- RIGHT PROFILE PANEL -->
+                <div class="about-right">
+
+                    <div class="about-visual" id="aboutVisual">
+
+                        <div class="visual-hud-top">
+                            <span class="hud-pill"><i class="hud-dot"></i> NEURAL CORE · ID 02</span>
+                            <span class="hud-coords" id="aboutCoords">X: 00 · Y: 00</span>
+                        </div>
+
+                        <div class="about-photo-box">
+                            <img
+                                src="prem-portrait.webp"
+                                alt="Prem Sagar - Data Scientist and AI/ML Engineer"
+                                class="about-photo">
+                            <canvas class="about-neural-canvas" id="aboutNeuralCanvas" aria-hidden="true"></canvas>
+                            <div class="about-scanline" aria-hidden="true"></div>
+                        </div>
+
+                        <div class="visual-caption-bar">
+                            <span class="visual-caption">
+                                CURIOUS MIND. DATA-DRIVEN THINKING.
+                            </span>
+                            <small class="visual-tag">16:9 RAW</small>
+                        </div>
+
+                    </div>
+
+                    <div class="about-info">
+
+                        <div class="info-item spotlight-card">
+                            <div class="info-top">
+                                <span>EDUCATION</span>
+                                <i class="info-num">01</i>
+                            </div>
+                            <strong>B.Tech — Computer Science</strong>
+                            <small>2023 — 2027</small>
+                        </div>
+
+                        <div class="info-item spotlight-card">
+                            <div class="info-top">
+                                <span>CURRENT EXPERIENCE</span>
+                                <i class="info-num">02</i>
+                            </div>
+                            <strong>IT Trainee — SuperSeva</strong>
+                            <small>Bangalore, India</small>
+                        </div>
+
+                        <div class="info-item info-item-wide spotlight-card">
+                            <div class="info-top">
+                                <span>CAREER FOCUS</span>
+                                <i class="info-num">03</i>
+                            </div>
+                            <strong>Data Science &amp; AI/ML Engineering</strong>
+                            <small>Learning • Building • Improving</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="about-bottomline">
+                <span>BASED IN INDIA</span>
+                <span>ALWAYS LEARNING SOMETHING NEW ↗</span>
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             CHAPTER 03 — SKILLS
+        ====================================== -->
+
+        <section class="skills-section" id="skills">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    03 / EXPERTISE
+                </span>
+
+                <h2>
+                    My Technical <span>Universe.</span>
+                </h2>
+
+                <p class="section-intro">
+                    Tools and technologies I use to explore data,
+                    develop models and build intelligent AI systems.
+                </p>
+
+                <div class="filter-bar" id="skillFilterBar" role="group" aria-label="Filter skills by category">
+                    <button type="button" class="filter-btn active" data-filter="all">All Domains</button>
+                    <button type="button" class="filter-btn" data-filter="programming">Programming</button>
+                    <button type="button" class="filter-btn" data-filter="data">Data Science</button>
+                    <button type="button" class="filter-btn" data-filter="ml">Machine Learning</button>
+                    <button type="button" class="filter-btn" data-filter="ai">Agentic &amp; GenAI</button>
+                </div>
+
+            </div>
+
+            <!-- Interactive Orbital Skill Constellation + Capability Radar -->
+            <div class="skills-universe-deck" id="skillsUniverseDeck">
+
+                <div class="skills-orbit-box spotlight-card">
+                    <div class="orbit-hud-top">
+                        <span class="orbit-hud-pill">
+                            <i class="ht-dot"></i>
+                            LIVE SKILL CONSTELLATION
+                        </span>
+                        <span class="orbit-hud-hint">Click any orbit node or card</span>
+                    </div>
+                    <canvas id="skillsOrbitCanvas" aria-label="Interactive orbital constellation of Prem Sagar's technical skills"></canvas>
+                    <div class="orbit-hud-bottom">
+                        <button type="button" class="orbit-node-pill active" data-domain="programming">01 Code</button>
+                        <button type="button" class="orbit-node-pill" data-domain="data">02 Data &amp; Viz</button>
+                        <button type="button" class="orbit-node-pill" data-domain="ml">03 ML &amp; DL</button>
+                        <button type="button" class="orbit-node-pill" data-domain="ai">04 Agentic &amp; GenAI</button>
+                    </div>
+                </div>
+
+                <div class="skills-inspector spotlight-card" id="skillsInspector">
+                    <div class="insp-head">
+                        <span class="insp-eyebrow" id="skillsInspEyebrow">01 / PROGRAMMING</span>
+                        <span class="insp-score" id="skillsInspScore">88% CORE</span>
+                    </div>
+                    <h3 id="skillsInspTitle">Programming &amp; Systems</h3>
+                    <p id="skillsInspDesc">Clean modular Python, interactive JavaScript interfaces, and structured PostgreSQL data pipelines.</p>
+
+                    <div class="insp-radar-wrap">
+                        <svg id="skillsRadarSvg" viewBox="0 0 240 200" aria-label="Capability radar chart">
+                            <g class="radar-grid">
+                                <polygon points="120,30 196,85 167,174 73,174 44,85" />
+                                <polygon points="120,52 173,91 153,153 87,153 67,91" />
+                                <polygon points="120,75 151,98 139,134 101,134 89,98" />
+                                <line x1="120" y1="108" x2="120" y2="30" />
+                                <line x1="120" y1="108" x2="196" y2="85" />
+                                <line x1="120" y1="108" x2="167" y2="174" />
+                                <line x1="120" y1="108" x2="73" y2="174" />
+                                <line x1="120" y1="108" x2="44" y2="85" />
+                            </g>
+                            <polygon class="radar-poly" id="skillsRadarPoly" points="120,38 188,88 160,165 82,163 54,89" />
+                            <g class="radar-dots" id="skillsRadarDots">
+                                <circle cx="120" cy="38" r="3.6" />
+                                <circle cx="188" cy="88" r="3.6" />
+                                <circle cx="160" cy="165" r="3.6" />
+                                <circle cx="82" cy="163" r="3.6" />
+                                <circle cx="54" cy="89" r="3.6" />
+                            </g>
+                            <text x="120" y="18" text-anchor="middle">THEORY</text>
+                            <text x="205" y="84" text-anchor="start">CODE</text>
+                            <text x="176" y="191" text-anchor="middle">PIPELINE</text>
+                            <text x="64" y="191" text-anchor="middle">VIZ</text>
+                            <text x="35" y="84" text-anchor="end">DEPLOY</text>
+                        </svg>
+                    </div>
+
+                    <div class="insp-tool-readout" id="skillsToolReadout">
+                        <span>ACTIVE FOCUS</span>
+                        <strong id="skillsToolText">Python · Algorithms, EDA automation &amp; ML backends</strong>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+                <article class="skill-card spotlight-card active-domain" data-category="programming" data-domain="programming">
+
+                    <div class="skill-card-head">
+                        <span>01 / PROGRAMMING</span>
+                        <div class="skill-head-right">
+                            <em class="skill-pct">88%</em>
+                            <i class="skill-glyph" aria-hidden="true">&lt;/&gt;</i>
+                        </div>
+                    </div>
+
+                    <h3>Programming</h3>
+
+                    <p>
+                        Programming, algorithmic problem-solving,
+                        and database engineering using Python, JS &amp; SQL.
+                    </p>
+
+                    <div class="skill-tags">
+                        <button type="button" class="skill-chip" data-tool="Python" data-domain="programming">Python</button>
+                        <button type="button" class="skill-chip" data-tool="JavaScript" data-domain="programming">JavaScript</button>
+                        <button type="button" class="skill-chip" data-tool="PostgreSQL" data-domain="programming">PostgreSQL</button>
+                    </div>
+
+                    <div class="skill-meter" aria-hidden="true">
+                        <span style="--meter: 88%"></span>
+                    </div>
+
+                </article>
+
+
+                <article class="skill-card spotlight-card" data-category="data" data-domain="data">
+
+                    <div class="skill-card-head">
+                        <span>02 / DATA &amp; VIZ</span>
+                        <div class="skill-head-right">
+                            <em class="skill-pct">92%</em>
+                            <i class="skill-glyph" aria-hidden="true">◈</i>
+                        </div>
+                    </div>
+
+                    <h3>Data Science &amp; Visualization</h3>
+
+                    <p>
+                        Vectorized array computing, exploratory analysis,
+                        data wrangling, and statistical storytelling.
+                    </p>
+
+                    <div class="skill-tags">
+                        <button type="button" class="skill-chip" data-tool="NumPy" data-domain="data">NumPy</button>
+                        <button type="button" class="skill-chip" data-tool="Pandas" data-domain="data">Pandas</button>
+                        <button type="button" class="skill-chip" data-tool="Matplotlib" data-domain="data">Matplotlib</button>
+                        <button type="button" class="skill-chip" data-tool="Seaborn" data-domain="data">Seaborn</button>
+                    </div>
+
+                    <div class="skill-meter" aria-hidden="true">
+                        <span style="--meter: 92%"></span>
+                    </div>
+
+                </article>
+
+
+                <article class="skill-card spotlight-card" data-category="ml" data-domain="ml">
+
+                    <div class="skill-card-head">
+                        <span>03 / MODELS &amp; DL</span>
+                        <div class="skill-head-right">
+                            <em class="skill-pct">89%</em>
+                            <i class="skill-glyph" aria-hidden="true">⬡</i>
+                        </div>
+                    </div>
+
+                    <h3>Machine Learning &amp; DL</h3>
+
+                    <p>
+                        Predictive regression, feature engineering,
+                        ensemble models, and neural network training curves.
+                    </p>
+
+                    <div class="skill-tags">
+                        <button type="button" class="skill-chip" data-tool="Scikit-learn" data-domain="ml">Scikit-learn</button>
+                        <button type="button" class="skill-chip" data-tool="Random Forest" data-domain="ml">Regression</button>
+                        <button type="button" class="skill-chip" data-tool="Deep Learning" data-domain="ml">Deep Learning</button>
+                    </div>
+
+                    <div class="skill-meter" aria-hidden="true">
+                        <span style="--meter: 89%"></span>
+                    </div>
+
+                </article>
+
+
+                <article class="skill-card spotlight-card" data-category="ai" data-domain="ai">
+
+                    <div class="skill-card-head">
+                        <span>04 / AGENTIC &amp; GENAI</span>
+                        <div class="skill-head-right">
+                            <em class="skill-pct">84%</em>
+                            <i class="skill-glyph" aria-hidden="true">✦</i>
+                        </div>
+                    </div>
+
+                    <h3>Agentic &amp; Generative AI</h3>
+
+                    <p>
+                        Building autonomous multi-step AI workflows,
+                        LLM integrations, prompt routing, and intelligent tools.
+                    </p>
+
+                    <div class="skill-tags">
+                        <button type="button" class="skill-chip" data-tool="Agentic AI" data-domain="ai">Agentic AI</button>
+                        <button type="button" class="skill-chip" data-tool="Generative AI" data-domain="ai">Generative AI</button>
+                        <button type="button" class="skill-chip" data-tool="LLM Pipelines" data-domain="ai">LLM Pipelines</button>
+                    </div>
+
+                    <div class="skill-meter" aria-hidden="true">
+                        <span style="--meter: 84%"></span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             CHAPTER 04 — PROJECTS
+        ====================================== -->
+
+        <section class="projects-section" id="projects">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    04 / SELECTED WORK
+                </span>
+
+                <h2>
+                    Ideas Into <span>Projects.</span>
+                </h2>
+
+                <p class="section-intro">
+                    Practical experiments and machine learning
+                    projects built through continuous learning.
+                </p>
+
+                <div class="filter-bar" id="projectFilterBar" role="group" aria-label="Filter projects by category">
+                    <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+                    <button type="button" class="filter-btn" data-filter="regression">Regression</button>
+                    <button type="button" class="filter-btn" data-filter="forecasting">Forecasting</button>
+                    <button type="button" class="filter-btn" data-filter="analytics">Analytics</button>
+                </div>
+
+            </div>
+
+
+            <div class="projects-grid">
+
+            <!-- PROJECT 01 -->
+            <article class="project-card project-featured spotlight-card" data-category="regression" data-project="car-price">
+
+                <div class="project-top">
+                    <div class="project-number">01</div>
+                    <div class="project-badges-right">
+                        <span class="project-live-dot"><i class="ht-dot"></i> LIVE MODEL</span>
+                        <span class="project-badge">FEATURED MODEL</span>
+                    </div>
+                </div>
+
+                <div class="project-featured-grid">
+                    <div class="project-content">
+
+                        <span>REGRESSION / MACHINE LEARNING</span>
+
+                        <h3>Car Price Prediction</h3>
+
+                        <p>
+                            A machine learning regression project that
+                            predicts used car resale prices using vehicle
+                            attributes and an ensemble Random Forest model.
+                        </p>
+
+                        <div class="pipeline-ribbon" aria-label="ML Pipeline Steps">
+                            <span>Ingest</span><i>→</i>
+                            <span>Clean</span><i>→</i>
+                            <span>Encode</span><i>→</i>
+                            <span class="pr-active">Predict ŷ</span>
+                        </div>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Scikit-learn</span>
+                            <span>Random Forest</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <button type="button" class="project-inspect-btn" data-open-project="car-price">
+                                Inspect Pipeline &amp; Sim <span>⚡</span>
+                            </button>
+                            <a
+                                href="https://github.com/premray1290-spec"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link">
+                                VIEW GITHUB <span>↗</span>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="project-telemetry">
+                        <div class="telemetry-head-row">
+                            <div class="telemetry-label">RANDOM FOREST REGRESSION LAB</div>
+                            <span class="telemetry-live-est" id="cardCarEst">Est: ₹6.85L</span>
+                        </div>
+                        <div class="project-metric">
+                            <div class="metric-header">
+                                <strong>0.9633</strong>
+                                <span>TEST R² SCORE</span>
+                            </div>
+                            <div class="metric-bar" aria-hidden="true">
+                                <span style="--fill: 96.33%"></span>
+                            </div>
+                        </div>
+                        <div class="card-canvas-wrap">
+                            <canvas id="projCarCanvas" aria-label="Interactive Random Forest car price regression plot"></canvas>
+                        </div>
+                        <div class="card-inline-controls">
+                            <label for="cardCarAge">Age: <strong id="cardCarAgeVal">3 yrs</strong></label>
+                            <input type="range" id="cardCarAge" min="1" max="12" value="3" aria-label="Simulate vehicle age">
+                        </div>
+                        <div class="telemetry-foot">
+                            <span>ENSEMBLE: 180 TREES</span>
+                            <span>MAE: ₹0.31L</span>
+                        </div>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 02 -->
+            <article class="project-card spotlight-card" data-category="forecasting" data-project="medistock">
+
+                <div class="project-top">
+                    <div class="project-number">02</div>
+                    <span class="project-badge">TIME SERIES</span>
+                </div>
+
+                <div class="project-content">
+
+                    <span>FORECASTING / DATA SCIENCE</span>
+
+                    <h3>MediStock AI</h3>
+
+                    <p>
+                        A pharmacy demand forecasting engine exploring
+                        historical medicine sales, lag features, and
+                        confidence intervals to prevent stockouts.
+                    </p>
+
+                    <div class="pipeline-ribbon" aria-label="Forecasting Pipeline">
+                        <span>Sales Log</span><i>→</i>
+                        <span>Lag Features</span><i>→</i>
+                        <span class="pr-active">Forecast Cone</span>
+                    </div>
+
+                    <div class="proj-viz-panel">
+                        <div class="proj-viz-head">
+                            <span id="mediHorizonLabel">HORIZON: 30D DEMAND</span>
+                            <div class="horizon-pills" role="group" aria-label="Forecast horizon">
+                                <button type="button" class="horizon-pill" data-horizon="7D">7D</button>
+                                <button type="button" class="horizon-pill active" data-horizon="30D">30D</button>
+                                <button type="button" class="horizon-pill" data-horizon="90D">90D</button>
+                            </div>
+                        </div>
+                        <canvas id="projMediCanvas" aria-label="Interactive MediStock AI demand forecast plot"></canvas>
+                    </div>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>Forecasting</span>
+                        <span>Time Series</span>
+                    </div>
+
+                    <div class="project-actions">
+                        <button type="button" class="project-inspect-btn" data-open-project="medistock">
+                            Inspect Pipeline &amp; Sim <span>⚡</span>
+                        </button>
+                        <a
+                            href="https://github.com/premray1290-spec"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link">
+                            VIEW GITHUB <span>↗</span>
+                        </a>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 03 -->
+            <article class="project-card spotlight-card" data-category="analytics" data-project="predictive-analytics">
+
+                <div class="project-top">
+                    <div class="project-number">03</div>
+                    <span class="project-badge">EDA &amp; CLASSIFICATION</span>
+                </div>
+
+                <div class="project-content">
+
+                    <span>DATA ANALYSIS / MACHINE LEARNING</span>
+
+                    <h3>Predictive Analytics</h3>
+
+                    <p>
+                        Structured classification and exploratory analysis
+                        pipelines evaluating decision boundaries, class
+                        separability, and precision-recall trade-offs.
+                    </p>
+
+                    <div class="pipeline-ribbon" aria-label="Classification Pipeline">
+                        <span>EDA</span><i>→</i>
+                        <span>Scaling</span><i>→</i>
+                        <span class="pr-active">Boundary</span>
+                    </div>
+
+                    <div class="proj-viz-panel">
+                        <div class="proj-viz-head">
+                            <span>CLASSIFICATION BOUNDARY</span>
+                            <span class="viz-metric-pill" id="predVizMetric">ACC 94.2% · F1 0.93</span>
+                        </div>
+                        <canvas id="projPredCanvas" aria-label="Interactive classification decision boundary visualization"></canvas>
+                    </div>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>EDA</span>
+                        <span>Scikit-learn</span>
+                        <span>Classification</span>
+                    </div>
+
+                    <div class="project-actions">
+                        <button type="button" class="project-inspect-btn" data-open-project="predictive-analytics">
+                            Inspect Pipeline &amp; Sim <span>⚡</span>
+                        </button>
+                        <a
+                            href="https://github.com/premray1290-spec"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link">
+                            VIEW GITHUB <span>↗</span>
+                        </a>
+                    </div>
+
+                </div>
+
+            </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             CHAPTER 05 — EXPERIENCE
+        ====================================== -->
+
+        <section class="experience-section" id="experience">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    05 / EXPERIENCE
+                </span>
+
+                <h2>
+                    My Professional <span>Journey.</span>
+                </h2>
+
+                <p class="section-intro">
+                    Applying backend engineering, relational databases, and
+                    AI integration inside real-world production workflows.
+                </p>
+
+            </div>
+
+
+            <div class="experience-timeline">
+
+                <article class="experience-card spotlight-card" id="expSuperSevaCard">
+
+                    <div class="experience-marker"></div>
+
+                    <div class="exp-grid">
+                        <div class="exp-main">
+                            <div class="exp-top-row">
+                                <span class="exp-tenure">IT TRAINEE · 2+ MONTHS</span>
+                                <span class="exp-active-pill"><i class="ht-dot"></i> BANGALORE, INDIA</span>
+                            </div>
+
+                            <h3>SuperSeva</h3>
+
+                            <p class="exp-summary">
+                                Working across web development, backend engineering,
+                                and AI integration, gaining hands-on exposure to
+                                production APIs, structured databases, and intelligent workflows.
+                            </p>
+
+                            <div class="exp-tracks" id="expTrackBar" role="tablist" aria-label="SuperSeva focus areas">
+                                <button type="button" class="exp-track-btn active" data-exp-track="backend" role="tab" aria-selected="true">Backend APIs</button>
+                                <button type="button" class="exp-track-btn" data-exp-track="database" role="tab" aria-selected="false">PostgreSQL</button>
+                                <button type="button" class="exp-track-btn" data-exp-track="ai" role="tab" aria-selected="false">AI Integration</button>
+                            </div>
+
+                            <div class="exp-track-detail" id="expTrackDetail">
+                                <div class="exp-detail-title" id="expDetailTitle">Node.js &amp; Express.js Service Layer</div>
+                                <p id="expDetailDesc">Designing modular REST endpoints, request validation, and clean service-controller workflows for scalable web applications.</p>
+                            </div>
+
+                            <div class="project-tags">
+                                <span>Node.js</span>
+                                <span>Express.js</span>
+                                <span>PostgreSQL</span>
+                                <span>AI Integration</span>
+                                <span>Backend Development</span>
+                            </div>
+                        </div>
+
+                        <div class="exp-arch-panel">
+                            <div class="exp-arch-head">
+                                <span>WORKFLOW ARCHITECTURE</span>
+                                <em id="expArchBadge">API PIPELINE</em>
+                            </div>
+                            <canvas id="expArchCanvas" aria-label="Interactive SuperSeva backend and AI workflow diagram"></canvas>
+                            <div class="exp-kpi-strip">
+                                <div><strong>3+</strong><span>Core Layers</span></div>
+                                <div><strong>SQL</strong><span>PostgreSQL</span></div>
+                                <div><strong>AI</strong><span>Integrated</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             CHAPTER 06 — EDUCATION
+        ====================================== -->
+
+        <section class="education-section" id="education">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    06 / EDUCATION
+                </span>
+
+                <h2>
+                    Academic <span>Foundation.</span>
+                </h2>
+
+                <p class="section-intro">
+                    Building a strong foundation in computer science,
+                    mathematics, programming and analytical problem-solving.
+                </p>
+
+            </div>
+
+            <!-- Interactive Academic Trajectory & Credential Telemetry -->
+            <div class="edu-trajectory-deck spotlight-card" id="eduTrajectoryDeck">
+                <div class="edu-traj-left">
+                    <div class="edu-traj-head">
+                        <span class="edu-traj-pill"><i class="ht-dot"></i> LEARNING TRAJECTORY</span>
+                        <span class="edu-traj-status" id="eduFocusStatus">PURSUING · CLASS OF 2027</span>
+                    </div>
+                    <h3 id="eduFocusTitle">B.Tech — Computer Science</h3>
+                    <p id="eduFocusInst">Guru Gobind Singh Educational Societies Technical Campus · Bokaro, Jharkhand</p>
+                    <div class="edu-step-pills" id="eduStepPills" role="tablist" aria-label="Academic milestones">
+                        <button type="button" class="edu-step-btn active" data-edu="btech" role="tab" aria-selected="true">01 · B.Tech CSE</button>
+                        <button type="button" class="edu-step-btn" data-edu="training" role="tab" aria-selected="false">04 · Python Cert</button>
+                        <button type="button" class="edu-step-btn" data-edu="twelfth" role="tab" aria-selected="false">02 · 12th Std</button>
+                        <button type="button" class="edu-step-btn" data-edu="tenth" role="tab" aria-selected="false">03 · 10th Std</button>
+                    </div>
+                </div>
+                <div class="edu-traj-right">
+                    <canvas id="eduTrajectoryCanvas" aria-label="Interactive academic progression curve"></canvas>
+                </div>
+            </div>
+
+
+            <div class="education-grid">
+
+                <article class="education-card spotlight-card active-edu" data-edu="btech">
+
+                    <div class="edu-card-top">
+                        <span class="education-year">2023 — 2027</span>
+                        <span class="edu-status-badge edu-live"><i class="ht-dot"></i> IN PROGRESS</span>
+                    </div>
+
+                    <div class="education-icon">01</div>
+
+                    <span class="education-type">
+                        UNDERGRADUATE DEGREE
+                    </span>
+
+                    <h3>
+                        B.Tech — Computer Science
+                    </h3>
+
+                    <p>
+                        Guru Gobind Singh Educational Societies
+                        Technical Campus
+                    </p>
+
+                    <div class="edu-chips">
+                        <span>Data Structures</span>
+                        <span>DBMS</span>
+                        <span>AI &amp; ML</span>
+                    </div>
+
+                    <div class="edu-progress-wrap">
+                        <div class="edu-progress-meta">
+                            <span>DEGREE TIMELINE</span>
+                            <strong>CLASS OF 2027</strong>
+                        </div>
+                        <div class="edu-progress-bar" aria-hidden="true">
+                            <span style="--edu-fill: 75%"></span>
+                        </div>
+                    </div>
+
+                    <small>
+                        Bokaro, Jharkhand, India
+                    </small>
+
+                </article>
+
+
+                <article class="education-card spotlight-card" data-edu="twelfth">
+
+                    <div class="edu-card-top">
+                        <span class="education-year">12th STANDARD</span>
+                        <span class="edu-status-badge">COMPLETED</span>
+                    </div>
+
+                    <div class="education-icon">02</div>
+
+                    <span class="education-type">
+                        HIGHER SECONDARY
+                    </span>
+
+                    <h3>
+                        Senior Secondary Education
+                    </h3>
+
+                    <p>
+                        Subash Public School
+                    </p>
+
+                    <div class="edu-chips">
+                        <span>Mathematics</span>
+                        <span>Physics</span>
+                        <span>Analytical Logic</span>
+                    </div>
+
+                    <div class="edu-progress-wrap">
+                        <div class="edu-progress-meta">
+                            <span>MILESTONE</span>
+                            <strong>100% VERIFIED</strong>
+                        </div>
+                        <div class="edu-progress-bar" aria-hidden="true">
+                            <span style="--edu-fill: 100%"></span>
+                        </div>
+                    </div>
+
+                    <small>
+                        Giridih, Jharkhand
+                    </small>
+
+                </article>
+
+
+                <article class="education-card spotlight-card" data-edu="tenth">
+
+                    <div class="edu-card-top">
+                        <span class="education-year">10th STANDARD</span>
+                        <span class="edu-status-badge">COMPLETED</span>
+                    </div>
+
+                    <div class="education-icon">03</div>
+
+                    <span class="education-type">
+                        SECONDARY EDUCATION
+                    </span>
+
+                    <h3>
+                        Secondary Education
+                    </h3>
+
+                    <p>
+                        Saraswati Sishu Vidya Mandir
+                    </p>
+
+                    <div class="edu-chips">
+                        <span>Core Science</span>
+                        <span>Mathematics</span>
+                        <span>Foundation</span>
+                    </div>
+
+                    <div class="edu-progress-wrap">
+                        <div class="edu-progress-meta">
+                            <span>MILESTONE</span>
+                            <strong>100% VERIFIED</strong>
+                        </div>
+                        <div class="edu-progress-bar" aria-hidden="true">
+                            <span style="--edu-fill: 100%"></span>
+                        </div>
+                    </div>
+
+                    <small>
+                        Barganda, Giridih, Jharkhand
+                    </small>
+
+                </article>
+
+
+                <article class="education-card spotlight-card" data-edu="training">
+
+                    <div class="edu-card-top">
+                        <span class="education-year">JUNE — AUGUST 2025</span>
+                        <span class="edu-status-badge">CERTIFIED</span>
+                    </div>
+
+                    <div class="education-icon">04</div>
+
+                    <span class="education-type">
+                        TECHNICAL TRAINING
+                    </span>
+
+                    <h3>
+                        Python Programming Training
+                    </h3>
+
+                    <p>
+                        Jharkhand STSE Association —
+                        GGSESTC Bokaro
+                    </p>
+
+                    <div class="edu-chips">
+                        <span>Python</span>
+                        <span>Problem Solving</span>
+                        <span>Certification</span>
+                    </div>
+
+                    <div class="edu-progress-wrap">
+                        <div class="edu-progress-meta">
+                            <span>TRAINING TRACK</span>
+                            <strong>CERTIFIED 2025</strong>
+                        </div>
+                        <div class="edu-progress-bar" aria-hidden="true">
+                            <span style="--edu-fill: 100%"></span>
+                        </div>
+                    </div>
+
+                    <small>
+                        Python Programming Training &amp; Certification
+                    </small>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             CHAPTER 07 — CONTACT
+        ====================================== -->
+
+        <section class="contact-section" id="contact">
+
+            <canvas id="contactSignalCanvas" aria-hidden="true"></canvas>
+
+            <div class="contact-topline">
+                <span>07 / LET'S CONNECT</span>
+                <span class="contact-ist-pill" id="contactIstTime">IST · INDIA · ONLINE</span>
+            </div>
+
+            <div class="contact-content">
+
+                <div class="contact-beacon">
+                    <i class="ht-dot"></i>
+                    AVAILABLE FOR DATA SCIENCE &amp; AI/ML OPPORTUNITIES
+                </div>
+
+                <p class="contact-eyebrow">
+                    HAVE AN IDEA OR OPPORTUNITY?
+                </p>
+
+                <h2>
+                    Let's build something
+                    <span>intelligent.</span>
+                </h2>
+
+                <p class="contact-description">
+                    Open to learning, collaboration and opportunities
+                    in Data Science, Machine Learning and Artificial
+                    Intelligence.
+                </p>
+
+                <div class="contact-cta-group">
+                    <a
+                        href="mailto:premray1290@gmail.com"
+                        class="contact-main-button">
+                        LET'S TALK <span>↗</span>
+                    </a>
+
+                    <button
+                        type="button"
+                        class="contact-copy-button"
+                        data-copy="premray1290@gmail.com"
+                        data-label="Email address">
+                        COPY EMAIL <span>⎘</span>
+                    </button>
+                </div>
+
+            </div>
+
+
+            <div class="contact-hub-grid">
+
+                <!-- Left: Interactive Quick Dispatch Terminal -->
+                <form class="contact-composer spotlight-card" id="contactComposer">
+                    <div class="composer-head">
+                        <span class="composer-title">QUICK DISPATCH TERMINAL</span>
+                        <span class="composer-status"><i class="ht-dot"></i> &lt;24H REPLY</span>
+                    </div>
+
+                    <div class="composer-intents" role="group" aria-label="Select conversation topic">
+                        <button type="button" class="intent-chip active" data-intent="Data Science / AI Role">AI/ML Role</button>
+                        <button type="button" class="intent-chip" data-intent="ML Project Collaboration">Collaboration</button>
+                        <button type="button" class="intent-chip" data-intent="Data Analytics Consultation">Analytics</button>
+                        <button type="button" class="intent-chip" data-intent="Internship Opportunity">Internship</button>
+                    </div>
+
+                    <div class="composer-fields">
+                        <div class="composer-row">
+                            <input type="text" id="msgSenderName" placeholder="Your Name" aria-label="Your Name" required>
+                            <input type="text" id="msgTopicSubject" value="Data Science / AI Role" placeholder="Subject" aria-label="Subject">
+                        </div>
+                        <textarea id="msgBodyText" rows="3" placeholder="Hi Prem, let's connect about..." aria-label="Message"></textarea>
+                    </div>
+
+                    <div class="composer-actions">
+                        <button type="submit" class="contact-main-button composer-send-btn">
+                            LAUNCH EMAIL <span>↗</span>
+                        </button>
+                        <button type="button" class="contact-copy-button composer-copy-btn" id="copyDraftBtn">
+                            COPY DRAFT <span>⎘</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Right: 2x2 Channel Grid -->
+                <div class="contact-details">
+
+                    <a href="mailto:premray1290@gmail.com"
+                        class="contact-detail spotlight-card">
+                        <span>EMAIL</span>
+                        <strong>premray1290@gmail.com</strong>
+                        <small>↗</small>
+                    </a>
+
+                    <a href="tel:+916203193911"
+                        class="contact-detail spotlight-card">
+                        <span>PHONE</span>
+                        <strong>+91 62031 93911</strong>
+                        <small>↗</small>
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/prem-sagar-797681362/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-detail spotlight-card">
+                        <span>LINKEDIN</span>
+                        <strong>Connect professionally</strong>
+                        <small>↗</small>
+                    </a>
+
+                    <a
+                        href="https://github.com/premray1290-spec"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-detail spotlight-card">
+                        <span>GITHUB</span>
+                        <strong>Explore my repositories</strong>
+                        <small>↗</small>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            Prem<span>.</span>
+        </a>
+
+        <span>PREM SAGAR © 2026</span>
+
+        <span>
+            DATA SCIENCE / ARTIFICIAL INTELLIGENCE
+        </span>
+
+        <a href="#home" class="back-to-top">
+            BACK TO TOP ↑
+        </a>
+
+    </footer>
+
+
+    <!-- CINEMATIC PAGE / SECTION TRANSITION OVERLAY -->
+    <div class="page-transition-curtain" id="pageTransitionCurtain" aria-hidden="true">
+        <div class="pt-beam"></div>
+        <div class="pt-hud">
+            <span class="pt-kicker">TELEPORTING TO</span>
+            <strong id="ptChapterName">04 / SELECTED WORK</strong>
+        </div>
+    </div>
+
+
+    <!-- PROJECT PIPELINE INSPECTOR MODAL -->
+    <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-card">
+            <div class="modal-header">
+                <div>
+                    <span class="modal-eyebrow" id="modalEyebrow">ML PIPELINE</span>
+                    <h3 id="modalTitle">Project Title</h3>
+                </div>
+                <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+            </div>
+            <p class="modal-summary" id="modalSummary"></p>
+            <div class="pipeline-steps" id="pipelineSteps"></div>
+            <div class="modal-playground" id="modalPlayground"></div>
+            <div class="modal-footer">
+                <div class="modal-tags" id="modalTags"></div>
+                <a href="https://github.com/premray1290-spec" target="_blank" rel="noopener noreferrer" class="project-link" id="modalGithub">
+                    OPEN GITHUB <span>↗</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- COMMAND PALETTE (CTRL/CMD + K) -->
+    <div class="cmd-backdrop" id="cmdBackdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Quick command palette">
+        <div class="cmd-box">
+            <div class="cmd-input-wrap">
+                <span class="cmd-icon">⌘</span>
+                <input type="text" id="cmdInput" placeholder="Jump to section or action (e.g. projects, copy email, github)..." autocomplete="off">
+                <kbd>ESC</kbd>
+            </div>
+            <div class="cmd-list" id="cmdList"></div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
